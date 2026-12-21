@@ -4,7 +4,7 @@ Turn any picture into a game of Tetris that builds it.
 
 <p align="center"><img src="docs/demo.gif" alt="Three Tetris games building the Mona Lisa, Big Ben and the Sydney Opera House" width="900"></p>
 
-<p align="center"><b><a href="https://bjorn-martinsson.github.io/my_tetris/examples/output/">▶ Watch it live in your browser</a></b></p>
+<p align="center"><b><a href="https://bjorn-martinsson.github.io/TetrisArt/examples/output/">▶ Watch it live in your browser</a></b></p>
 
 Every piece has a single colour, and the pieces are chosen so that the finished board looks as
 much like the picture as possible. The board is also one that can really be played: every piece
