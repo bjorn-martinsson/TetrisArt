@@ -1,0 +1,5 @@
+# Example pictures:   filename | caption | grid (optional, columns x rows)
+# Make the examples with:   python tetris_art.py examples/pictures.txt --out examples/output
+mona-lisa.png | Mona Lisa, Leonardo da Vinci (c. 1503–1519) | 10x20
+big-ben.png | Big Ben, London (1859) | 10x20
+sydney-opera-house.png | Sydney Opera House (1973) | 20x12
